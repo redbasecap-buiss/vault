@@ -2,7 +2,7 @@
 name = "vault"
 version = "0.1.0"
 edition = "2021"
-description = "Secure password manager with CLI and TUI — ChaCha20-Poly1305 encryption, Argon2id KDF, pure Rust"
+description = "Secure command-line password manager — ChaCha20-Poly1305 encryption, Argon2id KDF, pure Rust"
 license = "MIT"
 
 [dependencies]

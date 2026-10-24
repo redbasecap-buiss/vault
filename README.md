@@ -1,6 +1,6 @@
 # vault 🔐
 
-Secure password manager with CLI and TUI — ChaCha20-Poly1305 encryption, Argon2id KDF, pure Rust.
+Secure command-line password manager — ChaCha20-Poly1305 encryption, Argon2id KDF, pure Rust.
 
 ## Features
 
@@ -11,6 +11,14 @@ Secure password manager with CLI and TUI — ChaCha20-Poly1305 encryption, Argon
 - **CLI** commands: init, add, get, list, search, rm, gen
 - **Clipboard integration** with auto-copy
 - **Auto-backup** before every write
+
+## Install
+
+```bash
+cargo install --git https://github.com/quantumnic/vault
+```
+
+The vault file lives in your platform data directory (e.g. `~/Library/Application Support/vault/vault.enc` on macOS, `~/.local/share/vault/vault.enc` on Linux); override it with `--vault <path>`.
 
 ## Usage
 
@@ -26,6 +34,7 @@ vault add aws --username admin -g 32
 
 # Get entry (copies password to clipboard)
 vault get github
+vault get github --print   # print to stdout instead
 
 # List all entries
 vault list
@@ -52,7 +61,10 @@ vault rm old-service
 ## Building
 
 ```bash
+git clone https://github.com/quantumnic/vault
+cd vault
 cargo build --release
+./target/release/vault --help
 ```
 
 ## License
