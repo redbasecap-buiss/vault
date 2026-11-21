@@ -1,5 +1,7 @@
 # vault 🔐
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/redbasecap)
+
 Secure command-line password manager — ChaCha20-Poly1305 encryption, Argon2id KDF, pure Rust.
 
 ## Features
